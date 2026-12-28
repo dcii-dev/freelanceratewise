@@ -132,6 +132,20 @@ a:hover {
   color: var(--clr-accent-hover);
 }
 
+.site-footer__privacy-link,
+.site-footer__privacy-link:hover {
+  color: var(--clr-text);
+}
+
+.site-footer__privacy-link:hover {
+  text-decoration-thickness: 0.12em;
+}
+
+.site-footer__privacy-link:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
 code {
   font-family: var(--font-mono);
   font-size: 0.875em;
